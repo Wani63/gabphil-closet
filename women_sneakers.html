@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Women's Sneakers - Gabphil Closet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-brand">
+          <img
+            src="images/gabphil_closet_logo.png"
+            alt="Gabphil Closet"
+            class="logo"
+          />
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-desktop">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="men_wear.html" class="nav-link">Men</a></li>
+            <li><a href="women_wear.html" class="nav-link">Women</a></li>
+            <li><a href="kids_wear.html" class="nav-link">Kids</a></li>
+            <li class="dropdown">
+              <a href="#" class="nav-link active"
+                >Sneakers <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="dropdown-content">
+                <a href="men_sneakers.html">Men's Sneakers</a>
+                <a href="women_sneakers.html">Women's Sneakers</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <a href="login_signup.html" class="auth-link">
+            <i class="fas fa-user"></i>
+            <span>Login</span>
+          </a>
+          <button class="cart-btn" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav class="nav-mobile">
+        <ul class="mobile-nav-links">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="men_wear.html" class="mobile-nav-link">Men</a></li>
+          <li><a href="women_wear.html" class="mobile-nav-link">Women</a></li>
+          <li><a href="kids_wear.html" class="mobile-nav-link">Kids</a></li>
+          <li>
+            <a href="men_sneakers.html" class="mobile-nav-link"
+              >Men's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="women_sneakers.html" class="mobile-nav-link"
+              >Women's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="login_signup.html" class="mobile-nav-link">Login/Signup</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Women's Sneakers</h1>
+        <p class="page-subtitle">
+          Stylish and comfortable sneakers for every occasion
+        </p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <div class="product-card" data-product-id="501">
+            <img
+              src="images/FbpaNlwhoge4.jpg"
+              alt="Women's Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Trendy Fashion Sneakers</h3>
+              <p class="product-price">$94.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(501, 'Trendy Fashion Sneakers', 94.99, 'images/FbpaNlwhoge4.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="502">
+            <img
+              src="images/eCM1f2uG2P3w.jpg"
+              alt="Designer Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Designer Collection Sneakers</h3>
+              <p class="product-price">$119.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(502, 'Designer Collection Sneakers', 119.99, 'images/eCM1f2uG2P3w.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="503">
+            <img
+              src="images/bexI0aAD0GiI.jpg"
+              alt="Stylish Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Stylish Comfort Sneakers</h3>
+              <p class="product-price">$89.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(503, 'Stylish Comfort Sneakers', 89.99, 'images/bexI0aAD0GiI.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="504">
+            <img
+              src="images/JCqwE8H69Ph2.jpg"
+              alt="Casual Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Casual Everyday Sneakers</h3>
+              <p class="product-price">$74.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(504, 'Casual Everyday Sneakers', 74.99, 'images/JCqwE8H69Ph2.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="505">
+            <img
+              src="images/8DumTZEm5y6P.jpeg"
+              alt="Premium Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Premium Athletic Sneakers</h3>
+              <p class="product-price">$134.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(505, 'Premium Athletic Sneakers', 134.99, 'images/8DumTZEm5y6P.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="506">
+            <img
+              src="images/JaQQZtwcaRiH.jpeg"
+              alt="Comfortable Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Ultra Comfortable Sneakers</h3>
+              <p class="product-price">$79.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(506, 'Ultra Comfortable Sneakers', 79.99, 'images/JaQQZtwcaRiH.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="507">
+            <img
+              src="images/elcLhLElOwku.jpeg"
+              alt="White Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Classic White Sneakers</h3>
+              <p class="product-price">$69.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(507, 'Classic White Sneakers', 69.99, 'images/elcLhLElOwku.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="508">
+            <img
+              src="images/RJzqnNjnGwTn.jpeg"
+              alt="Leather Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Leather Fashion Sneakers</h3>
+              <p class="product-price">$109.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(508, 'Leather Fashion Sneakers', 109.99, 'images/RJzqnNjnGwTn.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <strong>Total: $<span id="cartTotal">0.00</span></strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Checkout</button>
+      </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <img
+              src="images/gabphil_closet_logo.png"
+              alt="Gabphil Closet"
+              class="footer-logo"
+            />
+            <p class="footer-description">
+              Your one-stop destination for fashion-forward clothing for the
+              entire family.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men_wear.html">Men's Wear</a></li>
+              <li><a href="women_wear.html">Women's Wear</a></li>
+              <li><a href="kids_wear.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Contact Info</h4>
+            <div class="contact-info">
+              <p><i class="fas fa-envelope"></i> gabrielnyarko63@gmail.com</p>
+              <p><i class="fas fa-phone"></i> +233 59 615-1363</p>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 123 Fashion Street, Style
+                City
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Gabphil Closet. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

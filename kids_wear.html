@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kids' Wear - Gabphil Closet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-brand">
+          <img
+            src="images/gabphil_closet_logo.png"
+            alt="Gabphil Closet"
+            class="logo"
+          />
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-desktop">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="men_wear.html" class="nav-link">Men</a></li>
+            <li><a href="women_wear.html" class="nav-link">Women</a></li>
+            <li><a href="kids_wear.html" class="nav-link active">Kids</a></li>
+            <li class="dropdown">
+              <a href="#" class="nav-link"
+                >Sneakers <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="dropdown-content">
+                <a href="men_sneakers.html">Men's Sneakers</a>
+                <a href="women_sneakers.html">Women's Sneakers</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <a href="login_signup.html" class="auth-link">
+            <i class="fas fa-user"></i>
+            <span>Login</span>
+          </a>
+          <button class="cart-btn" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav class="nav-mobile">
+        <ul class="mobile-nav-links">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="men_wear.html" class="mobile-nav-link">Men</a></li>
+          <li><a href="women_wear.html" class="mobile-nav-link">Women</a></li>
+          <li><a href="kids_wear.html" class="mobile-nav-link">Kids</a></li>
+          <li>
+            <a href="men_sneakers.html" class="mobile-nav-link"
+              >Men's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="women_sneakers.html" class="mobile-nav-link"
+              >Women's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="login_signup.html" class="mobile-nav-link">Login/Signup</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Kids' Wear</h1>
+        <p class="page-subtitle">
+          Fun and comfortable clothing for your little ones
+        </p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <div class="product-card" data-product-id="301">
+            <img
+              src="images/bODRcaXwg8LL.jpg"
+              alt="Kids Clothes"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Kids Casual Set</h3>
+              <p class="product-price">$34.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(301, 'Kids Casual Set', 34.99, 'images/bODRcaXwg8LL.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="302">
+            <img
+              src="images/fJ8ad9oPWhDu.jpg"
+              alt="Kids Fashion"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Trendy Kids Outfit</h3>
+              <p class="product-price">$42.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(302, 'Trendy Kids Outfit', 42.99, 'images/fJ8ad9oPWhDu.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="303">
+            <img
+              src="images/QswfDw1EEwxz.jpg"
+              alt="Kids Collection"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Colorful Kids Collection</h3>
+              <p class="product-price">$39.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(303, 'Colorful Kids Collection', 39.99, 'images/QswfDw1EEwxz.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="304">
+            <img
+              src="images/DaBU4D2czuqv.jpg"
+              alt="Kids Fashion Set"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Stylish Kids Set</h3>
+              <p class="product-price">$46.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(304, 'Stylish Kids Set', 46.99, 'images/DaBU4D2czuqv.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="305">
+            <img
+              src="images/iddza7QoGJYb.jpeg"
+              alt="Kids Fashion"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Premium Kids Wear</h3>
+              <p class="product-price">$52.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(305, 'Premium Kids Wear', 52.99, 'images/iddza7QoGJYb.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="306">
+            <img
+              src="images/rpWZgc9eZRKk.jpeg"
+              alt="Casual Kids"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Comfortable Casual Wear</h3>
+              <p class="product-price">$29.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(306, 'Comfortable Casual Wear', 29.99, 'images/rpWZgc9eZRKk.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="307">
+            <img
+              src="images/ipKTC7dHtaTP.jpeg"
+              alt="Active Kids"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Active Kids Outfit</h3>
+              <p class="product-price">$37.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(307, 'Active Kids Outfit', 37.99, 'images/ipKTC7dHtaTP.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="308">
+            <img
+              src="images/dOHwzrv9EjCi.jpeg"
+              alt="Kids Clothing"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Classic Kids Clothing</h3>
+              <p class="product-price">$31.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(308, 'Classic Kids Clothing', 31.99, 'images/dOHwzrv9EjCi.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <strong>Total: $<span id="cartTotal">0.00</span></strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Checkout</button>
+      </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <img
+              src="images/gabphil_closet_logo.png"
+              alt="Gabphil Closet"
+              class="footer-logo"
+            />
+            <p class="footer-description">
+              Your one-stop destination for fashion-forward clothing for the
+              entire family.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men_wear.html">Men's Wear</a></li>
+              <li><a href="women_wear.html">Women's Wear</a></li>
+              <li><a href="kids_wear.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Contact Info</h4>
+            <div class="contact-info">
+              <p><i class="fas fa-envelope"></i> gabrielnyarko63@gmail.com</p>
+              <p><i class="fas fa-phone"></i> +233 59 615-1363</p>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 123 Fashion Street, Style
+                City
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Gabphil Closet. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

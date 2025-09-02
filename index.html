@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gabphil Closet - Fashion for Everyone</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-brand">
+          <img
+            src="images/gabphil_closet_logo.png"
+            alt="Gabphil Closet"
+            class="logo"
+          />
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-desktop">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link active">Home</a></li>
+            <li><a href="men_wear.html" class="nav-link">Men</a></li>
+            <li><a href="women_wear.html" class="nav-link">Women</a></li>
+            <li><a href="kids_wear.html" class="nav-link">Kids</a></li>
+            <li class="dropdown">
+              <a href="#" class="nav-link"
+                >Sneakers <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="dropdown-content">
+                <a href="men_sneakers.html">Men's Sneakers</a>
+                <a href="women_sneakers.html">Women's Sneakers</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <a href="login_signup.html" class="auth-link">
+            <i class="fas fa-user"></i>
+            <span>Login</span>
+          </a>
+          <button class="cart-btn" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav class="nav-mobile">
+        <ul class="mobile-nav-links">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="men_wear.html" class="mobile-nav-link">Men</a></li>
+          <li><a href="women_wear.html" class="mobile-nav-link">Women</a></li>
+          <li><a href="kids_wear.html" class="mobile-nav-link">Kids</a></li>
+          <li>
+            <a href="men_sneakers.html" class="mobile-nav-link"
+              >Men's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="women_sneakers.html" class="mobile-nav-link"
+              >Women's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="login_signup.html" class="mobile-nav-link">Login/Signup</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">Welcome to Gabphil Closet</h1>
+          <p class="hero-subtitle">
+            Discover the latest fashion trends for men, women, and kids
+          </p>
+          <button class="cta-btn" onclick="scrollToCategories()">
+            Shop Now
+          </button>
+        </div>
+        <div class="hero-image">
+          <img
+            src="images/ht87n3F7Qz9n.jpg"
+            alt="Fashion Collection"
+            class="hero-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories" id="categories">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="category-grid">
+          <div class="category-card">
+            <img
+              src="images/XK3lZqdyyYOh.jpg"
+              alt="Men's Wear"
+              class="category-image"
+            />
+            <div class="category-content">
+              <h3 class="category-title">Men's Wear</h3>
+              <p class="category-description">
+                Stylish and comfortable clothing for men
+              </p>
+              <a href="men_wear.html" class="category-btn">Shop Men</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <img
+              src="images/kP0wvANHtPpx.jpg"
+              alt="Women's Wear"
+              class="category-image"
+            />
+            <div class="category-content">
+              <h3 class="category-title">Women's Wear</h3>
+              <p class="category-description">
+                Elegant and trendy fashion for women
+              </p>
+              <a href="women_wear.html" class="category-btn">Shop Women</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <img
+              src="images/QswfDw1EEwxz.jpg"
+              alt="Kids' Wear"
+              class="category-image"
+            />
+            <div class="category-content">
+              <h3 class="category-title">Kids' Wear</h3>
+              <p class="category-description">
+                Fun and comfortable clothes for children
+              </p>
+              <a href="kids_wear.html" class="category-btn">Shop Kids</a>
+            </div>
+          </div>
+
+          <div class="category-card">
+            <img
+              src="images/WFSFfvusF3u7.jpg"
+              alt="Sneakers"
+              class="category-image"
+            />
+            <div class="category-content">
+              <h3 class="category-title">Sneakers</h3>
+              <p class="category-description">
+                Premium sneakers for all occasions
+              </p>
+              <a href="men_sneakers.html" class="category-btn">Shop Sneakers</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured-products">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="products-grid">
+          <div class="product-card" data-product-id="1">
+            <img
+              src="images/bJnvwqv23y19.jpg"
+              alt="Casual Shirt"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Premium Casual Shirt</h3>
+              <p class="product-price">$49.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(1, 'Premium Casual Shirt', 49.99, 'images/bJnvwqv23y19.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="2">
+            <img
+              src="images/ObeMgcCxcKpB.jpg"
+              alt="Women's Dress"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Elegant Summer Dress</h3>
+              <p class="product-price">$79.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(2, 'Elegant Summer Dress', 79.99, 'images/ObeMgcCxcKpB.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="3">
+            <img
+              src="images/bODRcaXwg8LL.jpg"
+              alt="Kids Outfit"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Kids Casual Set</h3>
+              <p class="product-price">$34.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(3, 'Kids Casual Set', 34.99, 'images/bODRcaXwg8LL.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="4">
+            <img
+              src="images/rg1oSkhOYRi1.jpg"
+              alt="Men's Sneakers"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Classic Sneakers</h3>
+              <p class="product-price">$89.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(4, 'Classic Sneakers', 89.99, 'images/rg1oSkhOYRi1.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <strong>Total: $<span id="cartTotal">0.00</span></strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Checkout</button>
+      </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <img
+              src="images/gabphil_closet_logo.png"
+              alt="Gabphil Closet"
+              class="footer-logo"
+            />
+            <p class="footer-description">
+              Your one-stop destination for fashion-forward clothing for the
+              entire family.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men_wear.html">Men's Wear</a></li>
+              <li><a href="women_wear.html">Women's Wear</a></li>
+              <li><a href="kids_wear.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Contact Info</h4>
+            <div class="contact-info">
+              <p><i class="fas fa-envelope"></i> gabrielnyarko63@gmail.com</p>
+              <p><i class="fas fa-phone"></i> +233 59 615-1363</p>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 123 Fashion Street, Style
+                City
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Gabphil Closet. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

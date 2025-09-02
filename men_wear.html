@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Men's Wear - Gabphil Closet</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="container">
+        <div class="nav-brand">
+          <img
+            src="images/gabphil_closet_logo.png"
+            alt="Gabphil Closet"
+            class="logo"
+          />
+        </div>
+
+        <!-- Desktop Navigation -->
+        <nav class="nav-desktop">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="men_wear.html" class="nav-link active">Men</a></li>
+            <li><a href="women_wear.html" class="nav-link">Women</a></li>
+            <li><a href="kids_wear.html" class="nav-link">Kids</a></li>
+            <li class="dropdown">
+              <a href="#" class="nav-link"
+                >Sneakers <i class="fas fa-chevron-down"></i
+              ></a>
+              <div class="dropdown-content">
+                <a href="men_sneakers.html">Men's Sneakers</a>
+                <a href="women_sneakers.html">Women's Sneakers</a>
+              </div>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Header Actions -->
+        <div class="header-actions">
+          <a href="login_signup.html" class="auth-link">
+            <i class="fas fa-user"></i>
+            <span>Login</span>
+          </a>
+          <button class="cart-btn" onclick="toggleCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count">0</span>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav class="nav-mobile">
+        <ul class="mobile-nav-links">
+          <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+          <li><a href="men_wear.html" class="mobile-nav-link">Men</a></li>
+          <li><a href="women_wear.html" class="mobile-nav-link">Women</a></li>
+          <li><a href="kids_wear.html" class="mobile-nav-link">Kids</a></li>
+          <li>
+            <a href="men_sneakers.html" class="mobile-nav-link"
+              >Men's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="women_sneakers.html" class="mobile-nav-link"
+              >Women's Sneakers</a
+            >
+          </li>
+          <li>
+            <a href="login_signup.html" class="mobile-nav-link">Login/Signup</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+      <div class="container">
+        <h1 class="page-title">Men's Wear</h1>
+        <p class="page-subtitle">
+          Discover our premium collection of men's clothing
+        </p>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <div class="products-grid">
+          <div class="product-card" data-product-id="101">
+            <img
+              src="images/bJnvwqv23y19.jpg"
+              alt="Casual Shirt"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Premium Casual Shirt</h3>
+              <p class="product-price">$49.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(101, 'Premium Casual Shirt', 49.99, 'images/bJnvwqv23y19.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="102">
+            <img
+              src="images/xfiSWf95KkUu.jpg"
+              alt="Formal Suit"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Classic Business Suit</h3>
+              <p class="product-price">$299.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(102, 'Classic Business Suit', 299.99, 'images/xfiSWf95KkUu.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="103">
+            <img
+              src="images/XK3lZqdyyYOh.jpg"
+              alt="Casual Jacket"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Stylish Casual Jacket</h3>
+              <p class="product-price">$89.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(103, 'Stylish Casual Jacket', 89.99, 'images/XK3lZqdyyYOh.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="104">
+            <img
+              src="images/XPTcK80nwx3O.jpg"
+              alt="Polo Shirt"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Classic Polo Shirt</h3>
+              <p class="product-price">$39.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(104, 'Classic Polo Shirt', 39.99, 'images/XPTcK80nwx3O.jpg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="105">
+            <img
+              src="images/tAwMb9y0Oqtq.jpeg"
+              alt="Denim Jacket"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Vintage Denim Jacket</h3>
+              <p class="product-price">$79.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(105, 'Vintage Denim Jacket', 79.99, 'images/tAwMb9y0Oqtq.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="106">
+            <img
+              src="images/RnwwACuoy2IC.jpeg"
+              alt="Smart Casual"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Smart Casual Outfit</h3>
+              <p class="product-price">$129.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(106, 'Smart Casual Outfit', 129.99, 'images/RnwwACuoy2IC.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="107">
+            <img
+              src="images/GqwtAro2yB2W.jpeg"
+              alt="Casual Wear"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Relaxed Casual Wear</h3>
+              <p class="product-price">$59.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(107, 'Relaxed Casual Wear', 59.99, 'images/GqwtAro2yB2W.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card" data-product-id="108">
+            <img
+              src="images/3aKK3mQZap5l.jpeg"
+              alt="Urban Style"
+              class="product-image"
+            />
+            <div class="product-info">
+              <h3 class="product-name">Urban Style Set</h3>
+              <p class="product-price">$99.99</p>
+              <button
+                class="add-to-cart-btn"
+                onclick="addToCart(108, 'Urban Style Set', 99.99, 'images/3aKK3mQZap5l.jpeg')"
+              >
+                Add to Cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+      <div class="cart-header">
+        <h3>Shopping Cart</h3>
+        <button class="close-cart" onclick="toggleCart()">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems">
+        <p class="empty-cart">Your cart is empty</p>
+      </div>
+      <div class="cart-footer">
+        <div class="cart-total">
+          <strong>Total: $<span id="cartTotal">0.00</span></strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">Checkout</button>
+      </div>
+    </div>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <img
+              src="images/gabphil_closet_logo.png"
+              alt="Gabphil Closet"
+              class="footer-logo"
+            />
+            <p class="footer-description">
+              Your one-stop destination for fashion-forward clothing for the
+              entire family.
+            </p>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="men_wear.html">Men's Wear</a></li>
+              <li><a href="women_wear.html">Women's Wear</a></li>
+              <li><a href="kids_wear.html">Kids' Wear</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Contact Info</h4>
+            <div class="contact-info">
+              <p><i class="fas fa-envelope"></i> gabrielnyarko63@gmail.com</p>
+              <p><i class="fas fa-phone"></i> +233 59 615-1363</p>
+              <p>
+                <i class="fas fa-map-marker-alt"></i> 123 Fashion Street, Style
+                City
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h4 class="footer-title">Follow Us</h4>
+            <div class="social-links">
+              <a href="#" class="social-link"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="social-link"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Gabphil Closet. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
